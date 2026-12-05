@@ -1,91 +1,39 @@
-- repo: freebsd
-  srcname: benchmarks/wrk
-  binname: wrk-luajit
-  visiblename: benchmarks/wrk
+- repo: slackbuilds
+  srcname: network/wrk
+  visiblename: network/wrk
   version: 4.2.0
-  origversion: 4.2.0_2
+  origversion: null
   status: newest
-  summary: Modern HTTP benchmarking tool
   maintainers:
-    - osa@freebsd.org
+    - emmanueln@gmail.com
   categories:
-    - benchmarks
-- repo: ubuntu_25_10
-  subrepo: questing/universe
+    - network
+- repo: alpine_3_20
+  subrepo: community
   srcname: wrk
-  binnames:
-    - wrk
-  visiblename: wrk
-  version: 4.1.0
-  origversion: 4.1.0-4build2
-  status: outdated
+  binname: wrk-doc
+  visiblename: wrk-doc
+  version: 4.2.0
+  origversion: 4.2.0-r1
+  status: newest
+  summary: wrk is a modern HTTP benchmarking tool (documentation)
   maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/misc
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: wrk
-  binnames:
-    - wrk
-  visiblename: wrk
-  version: 4.1.0
-  origversion: 4.1.0-4build3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/misc
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
-  srcname: wrk
-  binnames:
-    - wrk
-  visiblename: wrk
-  version: 4.1.0
-  origversion: 4.1.0-4build4
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: wrk
-  binnames:
-    - wrk
-  visiblename: wrk
-  version: 4.1.0
-  origversion: 4.1.0-4build4
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/misc
-- repo: void_x86_64
-  subrepo: x86_64
+    - developer@it-offshore.co.uk
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
   srcname: wrk
   binname: wrk
   visiblename: wrk
   version: 4.2.0
-  origversion: 4.2.0_3
+  origversion: 4.2.0-r2
   status: newest
-  summary: Modern HTTP benchmarking tool
+  summary: wrk is a modern HTTP benchmarking tool
   maintainers:
-    - ncower@nil.dev
+    - developer@it-offshore.co.uk
   licenses:
     - Apache-2.0
-- repo: yacp
-  srcname: wrk
-  binnames:
-    - wrk
-  visiblename: wrk
-  version: 4.2.0
-  origversion: null
-  status: newest
-  summary: Modern HTTP benchmarking tool
-  categories:
-    - Net
 - repo: nix_stable_24_11
   srcname: wrk
   visiblename: wrk
@@ -95,182 +43,6 @@
   summary: HTTP benchmarking tool
   maintainers:
     - r.dahlen@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_05
-  srcname: wrk
-  visiblename: wrk
-  version: 4.2.0
-  origversion: null
-  status: newest
-  summary: HTTP benchmarking tool
-  maintainers:
-    - r.dahlen@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: debian_14
-  subrepo: forky/main
-  srcname: wrk
-  binnames:
-    - wrk
-  visiblename: wrk
-  version: 4.1.0
-  origversion: 4.1.0-4
-  status: outdated
-  maintainers:
-    - ssgelm@debian.org
-  categories:
-    - misc
-- repo: alpine_3_19
-  subrepo: community
-  srcname: wrk
-  binname: wrk
-  visiblename: wrk
-  version: 4.2.0
-  origversion: 4.2.0-r1
-  status: newest
-  summary: wrk is a modern HTTP benchmarking tool
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: wrk
-  visiblename: wrk
-  version: 4.2.0
-  origversion: null
-  status: newest
-  summary: HTTP benchmarking tool
-  maintainers:
-    - r.dahlen@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: wrk
-  binname: wrk
-  visiblename: wrk
-  version: 4.1.0
-  origversion: 4.1.0-r5
-  status: outdated
-  summary: wrk is a modern HTTP benchmarking tool
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: wrk
-  binname: wrk-doc
-  visiblename: wrk-doc
-  version: 4.1.0
-  origversion: 4.1.0-r5
-  status: outdated
-  summary: wrk is a modern HTTP benchmarking tool (documentation)
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: wrk
-  binname: wrk
-  visiblename: wrk
-  version: 4.2.0
-  origversion: 4.2.0-r0
-  status: newest
-  summary: wrk is a modern HTTP benchmarking tool
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: wrk
-  binname: wrk-doc
-  visiblename: wrk-doc
-  version: 4.2.0
-  origversion: 4.2.0-r0
-  status: newest
-  summary: wrk is a modern HTTP benchmarking tool (documentation)
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: wrk
-  binname: wrk-doc
-  visiblename: wrk-doc
-  version: 4.2.0
-  origversion: 4.2.0-r1
-  status: newest
-  summary: wrk is a modern HTTP benchmarking tool (documentation)
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: wrk
-  binname: wrk
-  visiblename: wrk
-  version: 4.2.0
-  origversion: 4.2.0-r1
-  status: newest
-  summary: wrk is a modern HTTP benchmarking tool
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: wrk
-  binname: wrk-doc
-  visiblename: wrk-doc
-  version: 4.2.0
-  origversion: 4.2.0-r1
-  status: newest
-  summary: wrk is a modern HTTP benchmarking tool (documentation)
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: wrk
-  binname: wrk
-  visiblename: wrk
-  version: 4.2.0
-  origversion: 4.2.0-r2
-  status: newest
-  summary: wrk is a modern HTTP benchmarking tool
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: wrk
-  visiblename: wrk
-  version: 4.2.0
-  origversion: null
-  status: newest
-  summary: HTTP benchmarking tool
-  maintainers:
-    - r.dahlen@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: wrk
-  binname: wrk-doc
-  visiblename: wrk-doc
-  version: 4.2.0
-  origversion: 4.2.0-r2
-  status: newest
-  summary: wrk is a modern HTTP benchmarking tool (documentation)
-  maintainers:
-    - developer@it-offshore.co.uk
   licenses:
     - Apache-2.0
 - repo: alpine_3_22
@@ -430,6 +202,17 @@
     - ssgelm@debian.org
   categories:
     - misc
+- repo: nix_stable_25_05
+  srcname: wrk
+  visiblename: wrk
+  version: 4.2.0
+  origversion: null
+  status: newest
+  summary: HTTP benchmarking tool
+  maintainers:
+    - r.dahlen@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: debian_12
   subrepo: bookworm/main
   srcname: wrk
@@ -445,6 +228,19 @@
     - misc
 - repo: debian_13
   subrepo: trixie/main
+  srcname: wrk
+  binnames:
+    - wrk
+  visiblename: wrk
+  version: 4.1.0
+  origversion: 4.1.0-4
+  status: outdated
+  maintainers:
+    - ssgelm@debian.org
+  categories:
+    - misc
+- repo: debian_14
+  subrepo: forky/main
   srcname: wrk
   binnames:
     - wrk
@@ -519,6 +315,18 @@
     - ssgelm@debian.org
   categories:
     - misc
+- repo: freebsd
+  srcname: benchmarks/wrk
+  binname: wrk-luajit
+  visiblename: benchmarks/wrk
+  version: 4.2.0
+  origversion: 4.2.0_2
+  status: newest
+  summary: Modern HTTP benchmarking tool
+  maintainers:
+    - osa@freebsd.org
+  categories:
+    - benchmarks
 - repo: freebsd
   srcname: benchmarks/wrk
   binname: wrk-luajit-openresty
@@ -596,7 +404,29 @@
     - Apache-2
   categories:
     - net
+- repo: nix_stable_24_05
+  srcname: wrk
+  visiblename: wrk
+  version: 4.2.0
+  origversion: null
+  status: newest
+  summary: HTTP benchmarking tool
+  maintainers:
+    - r.dahlen@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_26_05
+  srcname: wrk
+  visiblename: wrk
+  version: 4.2.0
+  origversion: null
+  status: newest
+  summary: HTTP benchmarking tool
+  maintainers:
+    - r.dahlen@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
   srcname: wrk
   visiblename: wrk
   version: 4.2.0
@@ -670,120 +500,6 @@
     - Apache-2.0
   categories:
     - Productivity/Networking/Web/Utilities
-- repo: pardus_21
-  subrepo: main
-  srcname: wrk
-  binnames:
-    - wrk
-  visiblename: wrk
-  version: 4.1.0
-  origversion: 4.1.0-3
-  status: outdated
-  maintainers:
-    - ssgelm@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: wrk
-  binnames:
-    - wrk
-  visiblename: wrk
-  version: 4.1.0
-  origversion: 4.1.0-4
-  status: outdated
-  maintainers:
-    - ssgelm@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: wrk
-  binnames:
-    - wrk
-  visiblename: wrk
-  version: 4.1.0
-  origversion: 4.1.0-4
-  status: outdated
-  maintainers:
-    - ssgelm@debian.org
-  categories:
-    - misc
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: wrk
-  binnames:
-    - wrk
-  visiblename: wrk
-  version: 4.1.0
-  origversion: 4.1.0-3
-  status: outdated
-  maintainers:
-    - ssgelm@debian.org
-  categories:
-    - web
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: wrk
-  binnames:
-    - wrk
-  visiblename: wrk
-  version: 4.1.0
-  origversion: 4.1.0-4
-  status: outdated
-  maintainers:
-    - ssgelm@debian.org
-  categories:
-    - web
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: wrk
-  binnames:
-    - wrk
-  visiblename: wrk
-  version: 4.1.0
-  origversion: 4.1.0-3+rpi1
-  status: outdated
-  maintainers:
-    - ssgelm@debian.org
-  categories:
-    - web
-- repo: raspbian_stable
-  subrepo: main
-  srcname: wrk
-  binnames:
-    - wrk
-  visiblename: wrk
-  version: 4.1.0
-  origversion: 4.1.0-3+rpi1
-  status: outdated
-  maintainers:
-    - ssgelm@debian.org
-  categories:
-    - web
-- repo: raspbian_testing
-  subrepo: main
-  srcname: wrk
-  binnames:
-    - wrk
-  visiblename: wrk
-  version: 4.1.0
-  origversion: 4.1.0-3+rpi1
-  status: outdated
-  maintainers:
-    - ssgelm@debian.org
-  categories:
-    - web
-- repo: slackbuilds
-  srcname: network/wrk
-  visiblename: network/wrk
-  version: 4.2.0
-  origversion: null
-  status: newest
-  maintainers:
-    - emmanueln@gmail.com
-  categories:
-    - network
 - repo: spack
   srcname: wrk
   visiblename: wrk
@@ -856,3 +572,272 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/misc
+- repo: ubuntu_25_10
+  subrepo: questing/universe
+  srcname: wrk
+  binnames:
+    - wrk
+  visiblename: wrk
+  version: 4.1.0
+  origversion: 4.1.0-4build2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/misc
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: wrk
+  binnames:
+    - wrk
+  visiblename: wrk
+  version: 4.1.0
+  origversion: 4.1.0-4build3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/misc
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: wrk
+  binnames:
+    - wrk
+  visiblename: wrk
+  version: 4.1.0
+  origversion: 4.1.0-4build4
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: wrk
+  binnames:
+    - wrk
+  visiblename: wrk
+  version: 4.1.0
+  origversion: 4.1.0-4build4
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/misc
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: wrk
+  binname: wrk
+  visiblename: wrk
+  version: 4.2.0
+  origversion: 4.2.0_3
+  status: newest
+  summary: Modern HTTP benchmarking tool
+  maintainers:
+    - ncower@nil.dev
+  licenses:
+    - Apache-2.0
+- repo: yacp
+  srcname: wrk
+  binnames:
+    - wrk
+  visiblename: wrk
+  version: 4.2.0
+  origversion: null
+  status: newest
+  summary: Modern HTTP benchmarking tool
+  categories:
+    - Net
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: wrk
+  binnames:
+    - wrk
+  visiblename: wrk
+  version: 4.1.0
+  origversion: 4.1.0-4
+  status: outdated
+  maintainers:
+    - ssgelm@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: wrk
+  binnames:
+    - wrk
+  visiblename: wrk
+  version: 4.1.0
+  origversion: 4.1.0-4
+  status: outdated
+  maintainers:
+    - ssgelm@debian.org
+  categories:
+    - misc
+- repo: nix_stable_25_11
+  srcname: wrk
+  visiblename: wrk
+  version: 4.2.0
+  origversion: null
+  status: newest
+  summary: HTTP benchmarking tool
+  maintainers:
+    - r.dahlen@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: wrk
+  binnames:
+    - wrk
+  visiblename: wrk
+  version: 4.1.0
+  origversion: 4.1.0-3
+  status: outdated
+  maintainers:
+    - ssgelm@debian.org
+  categories:
+    - web
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: wrk
+  binnames:
+    - wrk
+  visiblename: wrk
+  version: 4.1.0
+  origversion: 4.1.0-4
+  status: outdated
+  maintainers:
+    - ssgelm@debian.org
+  categories:
+    - web
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: wrk
+  binnames:
+    - wrk
+  visiblename: wrk
+  version: 4.1.0
+  origversion: 4.1.0-3+rpi1
+  status: outdated
+  maintainers:
+    - ssgelm@debian.org
+  categories:
+    - web
+- repo: raspbian_stable
+  subrepo: main
+  srcname: wrk
+  binnames:
+    - wrk
+  visiblename: wrk
+  version: 4.1.0
+  origversion: 4.1.0-3+rpi1
+  status: outdated
+  maintainers:
+    - ssgelm@debian.org
+  categories:
+    - web
+- repo: raspbian_testing
+  subrepo: main
+  srcname: wrk
+  binnames:
+    - wrk
+  visiblename: wrk
+  version: 4.1.0
+  origversion: 4.1.0-3+rpi1
+  status: outdated
+  maintainers:
+    - ssgelm@debian.org
+  categories:
+    - web
+- repo: pardus_21
+  subrepo: main
+  srcname: wrk
+  binnames:
+    - wrk
+  visiblename: wrk
+  version: 4.1.0
+  origversion: 4.1.0-3
+  status: outdated
+  maintainers:
+    - ssgelm@debian.org
+  categories:
+    - misc
+- repo: alpine_3_21
+  subrepo: community
+  srcname: wrk
+  binname: wrk-doc
+  visiblename: wrk-doc
+  version: 4.2.0
+  origversion: 4.2.0-r2
+  status: newest
+  summary: wrk is a modern HTTP benchmarking tool (documentation)
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_18
+  subrepo: community
+  srcname: wrk
+  binname: wrk
+  visiblename: wrk
+  version: 4.2.0
+  origversion: 4.2.0-r0
+  status: newest
+  summary: wrk is a modern HTTP benchmarking tool
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_18
+  subrepo: community
+  srcname: wrk
+  binname: wrk-doc
+  visiblename: wrk-doc
+  version: 4.2.0
+  origversion: 4.2.0-r0
+  status: newest
+  summary: wrk is a modern HTTP benchmarking tool (documentation)
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: wrk
+  binname: wrk
+  visiblename: wrk
+  version: 4.2.0
+  origversion: 4.2.0-r1
+  status: newest
+  summary: wrk is a modern HTTP benchmarking tool
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: wrk
+  binname: wrk-doc
+  visiblename: wrk-doc
+  version: 4.2.0
+  origversion: 4.2.0-r1
+  status: newest
+  summary: wrk is a modern HTTP benchmarking tool (documentation)
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: wrk
+  binname: wrk
+  visiblename: wrk
+  version: 4.2.0
+  origversion: 4.2.0-r1
+  status: newest
+  summary: wrk is a modern HTTP benchmarking tool
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - Apache-2.0
