@@ -31,7 +31,7 @@ Total: **4,962** lines of code across **39** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 40,418 · **Forks**: 3,018 · **Open issues**: 0 · **Contributors**: 1
+- **Stars**: 40,416 · **Forks**: 3,017 · **Open issues**: 0 · **Contributors**: 1
 
 ## Totals (cumulative)
 
@@ -41,12 +41,12 @@ Total: **4,962** lines of code across **39** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-04 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for wrk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:12:50Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:09:10Z._
